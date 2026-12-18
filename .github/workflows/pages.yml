@@ -1,0 +1,62 @@
+name: Deploy website (legal pages + admin + preview)
+
+# Publishes to https://<owner>.github.io/<repo>/
+#   /                 privacy policy, terms and the other pages (from /site, editable in the admin panel)
+#   /admin/           the admin panel
+#   /preview/         read-only catalogue preview
+# One-time setup: repo Settings -> Pages -> Source: "GitHub Actions".
+
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', 'legal/**', 'admin/**', 'preview/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build legal site
+        run: node site/build.mjs
+
+      - name: Build admin panel
+        run: npm ci && npm run build
+        working-directory: admin
+
+      - name: Build preview
+        run: npm ci && npm run build
+        working-directory: preview
+
+      - name: Assemble
+        run: |
+          mkdir -p _site
+          cp -r site/dist/. _site/
+          mkdir -p _site/admin _site/preview
+          cp -r admin/dist/. _site/admin/
+          cp -r preview/dist/. _site/preview/
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
+        
