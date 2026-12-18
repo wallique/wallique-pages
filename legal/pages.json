@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "privacy-policy",
+    "title": "Privacy Policy",
+    "body": "Wallique (\"we\", \"our\", \"the app\") provides HD wallpapers and live video wallpapers for Android. This policy explains what information the app handles and why.\n\n## Information we collect\n\n**If you sign in with Google:** we receive your name, email address and profile picture from your Google account. We do not receive your Google password and we do not access your Gmail, Drive, contacts or any other Google data. Only these basic profile details are requested.\n\n**If you continue as a guest:** no account is created and we do not collect your name or email.\n\n**On your device only:** favorites, folders, recently viewed, download history, applied history and your settings are stored on your phone. Clearing the app's data removes them.\n\n**Anonymous usage counts:** when you view, download, apply, favorite or share a wallpaper, the app sends the wallpaper's id, the type of action and a random one-time id. It contains no account, device identifier or location. You can switch this off in Settings → Privacy.\n\n**Reports:** if you report a wallpaper, the reason and the optional text you write are sent to us so we can review it. Please do not include personal information.\n\n**Network data:** wallpapers are loaded from our servers. As with any internet request, your IP address is visible to the server.\n\n## How we use it\n\n- To sign you in and show your name and photo inside the app.\n- To keep the app working, fix problems and review reports.\n- To count which wallpapers are popular, anonymously.\n\nWe do **not** sell your information, we do **not** show advertising and the app contains no third-party analytics or tracking SDKs.\n\n## Where data is stored\n\nAccount data is stored with our backend provider, Supabase, and sign-in is handled by Google Sign-In. Both process data under their own privacy policies.\n\n## Files on your phone\n\nDownloads are saved to Pictures/Wallique (images) and Movies/Wallique (live videos). The automatic changer runs on your phone and downloads wallpapers from the source you choose.\n\n## Your choices and deletion\n\nYou can sign out at any time from Profile. To delete your account and the data linked to it, follow the steps on our [Data Deletion](data-deletion) page.\n\n## Children\n\nWallique is not directed to children under 13 and we do not knowingly collect their personal information.\n\n## Changes\n\nWe may update this policy. The date at the top of this page shows when it last changed.\n\n## Contact\n\nQuestions? Write to contactwallique@gmail.com.",
+    "sort_order": 10
+  },
+  {
+    "slug": "terms-of-service",
+    "title": "Terms of Service",
+    "body": "By using Wallique you agree to these terms. If you do not agree, please do not use the app.\n\n## Personal use\n\nWallpapers are provided for use as backgrounds on your own devices. Please do not resell, redistribute or claim them as your own.\n\n## Your account\n\nYou can use Wallique as a guest or sign in with Google. You are responsible for activity on your account. You can sign out or request deletion at any time (see [Data Deletion](data-deletion)).\n\n## Acceptable use\n\n- Do not try to disrupt, overload or break into the app or its servers.\n- Do not use automated tools to copy the catalogue in bulk.\n- Do not misuse the report feature.\n\n## Rights and content\n\nEach wallpaper shows its license or source information where available. If you believe something infringes your rights, see [Copyright & Content Removal](copyright-dmca).\n\n## Availability\n\nWallpapers and features may be added, changed or removed at any time. The app is provided \"as is\" without warranty of any kind, see [Disclaimer](disclaimer).\n\n## Changes\n\nWe may update these terms. Continuing to use the app after a change means you accept the new terms.\n\n## Contact\n\ncontactwallique@gmail.com",
+    "sort_order": 20
+  },
+  {
+    "slug": "data-deletion",
+    "title": "Data Deletion",
+    "body": "You can ask us to delete your Wallique account and the data linked to it at any time.\n\n## What is deleted\n\n- Your account record (name, email address, profile picture link).\n- Any data we hold that is linked to that account.\n\nAnonymous usage counts and wallpaper reports are not linked to your identity and may be kept.\n\n## How to request deletion\n\n1. Send an email to **contactwallique@gmail.com** from the address you used to sign in.\n2. Use the subject line **Delete my Wallique account**.\n3. We will confirm and delete your account within 30 days.\n\n## Data stored only on your phone\n\nFavorites, folders and history are stored on your device only. To remove them, clear the app's data in Android Settings → Apps → Wallique → Storage, or uninstall the app.\n\n## Stop Google access\n\nYou can also remove Wallique's access from your Google account at [myaccount.google.com/permissions](https://myaccount.google.com/permissions).",
+    "sort_order": 30
+  },
+  {
+    "slug": "copyright-dmca",
+    "title": "Copyright & Content Removal",
+    "body": "We respect the rights of artists and photographers. If you believe a wallpaper in Wallique infringes your copyright, tell us and we will review it.\n\n## What to send\n\nEmail **contactwallique@gmail.com** with:\n\n- Your name and contact details.\n- A description of the work you own.\n- The wallpaper's name (as shown in the app) or a screenshot of it.\n- A statement that you are the owner or authorised to act for the owner.\n\n## What happens next\n\nWe review each request promptly. If the claim is valid, the wallpaper is removed. You can also use **Report a problem** inside the app on any wallpaper.",
+    "sort_order": 40
+  },
+  {
+    "slug": "disclaimer",
+    "title": "Disclaimer",
+    "body": "Wallique is provided \"as is\" and \"as available\", without warranties of any kind.\n\n- Wallpapers are shown for personal use. Colours may look different on different screens.\n- Live wallpapers use extra battery and data. Use Wi-Fi-only downloads in Settings if you want to save mobile data.\n- We are not responsible for loss of data or any damage resulting from use of the app.\n- Links to external websites are provided for convenience; we do not control their content.\n\nFor questions, contact contactwallique@gmail.com.",
+    "sort_order": 50
+  },
+  {
+    "slug": "content-license",
+    "title": "Wallpaper License",
+    "body": "Wallpapers in Wallique are for **personal, non-commercial use** as phone backgrounds.\n\n## You may\n\n- Download and set wallpapers on your own devices.\n- Share a link to the app with friends.\n\n## You may not\n\n- Sell, re-upload or redistribute the wallpapers.\n- Use them in commercial products, ads or other apps.\n- Remove credits where a wallpaper shows them.\n\nA wallpaper's own page in the app shows its license or source where available. Anything not stated here stays with its original creator.",
+    "sort_order": 60
+  },
+  {
+    "slug": "about-us",
+    "title": "About Us",
+    "body": "**Wallique** brings premium HD wallpapers and live video wallpapers to your Android phone.\n\n- Hand-picked static and live wallpapers\n- AMOLED, HD and 4K filters\n- Wallpaper of the Day and curated collections\n- Automatic wallpaper changer\n- No ads\n\nHave feedback or an idea? Write to contactwallique@gmail.com.",
+    "sort_order": 70
+  },
+  {
+    "slug": "contact-us",
+    "title": "Contact Us",
+    "body": "We would love to hear from you.\n\n- **Support and feedback:** contactwallique@gmail.com\n- **Account or data deletion:** see [Data Deletion](data-deletion)\n- **Copyright concerns:** see [Copyright & Content Removal](copyright-dmca)\n\nWe usually reply within a few days.",
+    "sort_order": 80
+  },
+  {
+    "slug": "open-source-licenses",
+    "title": "Open-source licenses",
+    "body": "Wallique is built with these open-source libraries, each used under the Apache License 2.0:\n\n- Kotlin and kotlinx.coroutines: JetBrains\n- AndroidX (Core, Activity, Navigation, Lifecycle, WorkManager, Credentials): Google\n- Jetpack Compose and Material 3: Google\n- Media3 / ExoPlayer: Google\n- Coil (image loading): Coil Contributors\n- OkHttp: Square, Inc.\n\nThe full license text is available at [apache.org/licenses/LICENSE-2.0](https://www.apache.org/licenses/LICENSE-2.0).",
+    "sort_order": 90
+  }
+]
