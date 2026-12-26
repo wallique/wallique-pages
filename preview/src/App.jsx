@@ -60,7 +60,7 @@ export default function App() {
             <button className="btn" onClick={() => toggleFav(open.id)}>{favs.includes(open.id) ? 'Saved' : 'Save'}</button>
           </div>
           <p className="muted" style={{ fontSize: 12, marginTop: 10 }}>
-            Web preview only. Downloading and setting wallpapers is done in the Wallique Android app.
+            Web preview only. Downloading and setting wallpapers is done in the walliQ Android app.
           </p>
         </div>
       </div>
@@ -73,7 +73,7 @@ export default function App() {
         {tab === 'home' && (
           <>
             <div className="top">
-              <h1>Wallique</h1>
+              <h1>walliQ</h1>
               <div className="subs">
                 {SUBS.map((s, i) => (
                   <span key={s} className={i === sub ? 'sub on' : 'sub'} onClick={() => setSub(i)}>{s}</span>

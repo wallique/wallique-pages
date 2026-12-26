@@ -47,7 +47,7 @@ load().then((rows) => {
   if (!slug) return
   const page = rows.find((r) => r.slug === slug)
   if (!page) { if (isCustomPage) notFound(); return }
-  document.title = page.title + ' · Wallique'
+  document.title = page.title + ' · walliQ'
   document.getElementById('page-title').textContent = page.title
   document.getElementById('page-updated').textContent = 'Last updated: ' + fmt(page.updated_at)
   document.getElementById('page-body').innerHTML = renderMarkdown(page.body)

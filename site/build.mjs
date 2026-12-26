@@ -23,20 +23,20 @@ function shell({ title, bodyAttrs, main, active }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
-<meta name="description" content="Wallique: premium HD and live wallpapers for Android.">
+<meta name="description" content="walliQ: premium HD and live wallpapers for Android.">
 <link rel="icon" href="logo.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body ${bodyAttrs}>
 <header class="top">
-  <a class="brand" href="index.html"><img src="logo.png" alt="">WALLIQUE</a>
+  <a class="brand" href="index.html"><img src="logo.png" alt="">walliQ</a>
   <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
 </header>
 <div class="drawer" id="drawer" aria-hidden="true">
   <div class="shade"></div>
   <nav aria-label="Pages">
     <button class="close" aria-label="Close menu">×</button>
-    <h2>Wallique</h2>
+    <h2>walliQ</h2>
     <a href="index.html">Home</a>
     <h2>Policies &amp; info</h2>
     <div id="menu-links">${menu(active)}</div>
@@ -45,7 +45,7 @@ function shell({ title, bodyAttrs, main, active }) {
 <main>
 ${main}
 </main>
-<footer>© Wallique · <a href="mailto:contactwallique@gmail.com">contactwallique@gmail.com</a></footer>
+<footer>© walliQ · <a href="mailto:contactwallique@gmail.com">contactwallique@gmail.com</a></footer>
 <script type="module" src="app.js"></script>
 </body>
 </html>
@@ -63,7 +63,7 @@ mkdirSync(dist, { recursive: true })
 
 for (const p of pages) {
   writeFileSync(join(dist, p.slug + '.html'), shell({
-    title: p.title + ' · Wallique',
+    title: p.title + ' · walliQ',
     bodyAttrs: `data-slug="${esc(p.slug)}"`,
     main: pageMain(p.title, renderMarkdown(p.body), BAKED_DATE),
     active: p.slug
@@ -71,13 +71,13 @@ for (const p of pages) {
 }
 
 writeFileSync(join(dist, 'page.html'), shell({
-  title: 'Wallique',
+  title: 'walliQ',
   bodyAttrs: 'data-page="dynamic"',
   main: pageMain('Loading…', '<p>Loading…</p>', '').replace('Last updated: ', ''),
   active: ''
 }))
 writeFileSync(join(dist, '404.html'), shell({
-  title: 'Page not found · Wallique',
+  title: 'Page not found · walliQ',
   bodyAttrs: '',
   main: '<h1>Page not found</h1><p>This page does not exist. <a href="index.html">Go to the home page</a>.</p>',
   active: ''
@@ -85,10 +85,10 @@ writeFileSync(join(dist, '404.html'), shell({
 
 const cards = pages.map((p) => `<a href="${esc(pageHref(p.slug))}">${esc(p.title)}</a>`).join('\n')
 writeFileSync(join(dist, 'index.html'), shell({
-  title: 'Wallique · Premium wallpapers for Android',
+  title: 'walliQ · Premium wallpapers for Android',
   bodyAttrs: '',
   main: `<section class="hero">
-<h1>Wallique</h1>
+<h1>walliQ</h1>
 <p>Discover stunning HD wallpapers and live video wallpapers for every mood.</p>
 </section>
 <h2>Policies &amp; information</h2>

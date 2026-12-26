@@ -63,7 +63,7 @@ function Login() {
   return (
     <div className="center">
       <form className="card login" onSubmit={submit}>
-        <h1>WALLIQUE</h1>
+        <h1>walliQ</h1>
         <p className="muted">Admin panel</p>
         <input type="email" placeholder="Email" value={email} onChange={(e) => setEmail(e.target.value)} required autoComplete="username" />
         <input type="password" placeholder="Password" value={password} onChange={(e) => setPassword(e.target.value)} required autoComplete="current-password" />
@@ -123,7 +123,7 @@ function Dashboard({ schema }) {
   return (
     <div className="shell">
       <aside className="side">
-        <h1>WALLIQUE</h1>
+        <h1>walliQ</h1>
         <nav className="nav">
           {NAV.map(([k, l]) => (
             <button key={k} className={tab === k ? 'active' : ''} onClick={() => go(k)}>{l}</button>
