@@ -11,7 +11,7 @@ const here = dirname(fileURLToPath(import.meta.url))
 const dist = join(here, 'dist')
 const pages = JSON.parse(readFileSync(join(here, '..', 'legal', 'pages.json'), 'utf8')).sort((a, b) => a.sort_order - b.sort_order)
 // Shown until the live version loads. Change it when you change legal/pages.json.
-const BAKED_DATE = '18 December 2026'
+const BAKED_DATE = '27 December 2026'
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 const menu = (active) => pages.map((p) => `<a href="${esc(pageHref(p.slug))}"${p.slug === active ? ' class="active"' : ''}>${esc(p.title)}</a>`).join('')
